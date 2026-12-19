@@ -1,0 +1,47 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-19 12:46:32,091 [    INFO] Validating 18 files
+2026-12-19 12:46:43,313 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-19 12:46:43,354 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-19 12:46:44,077 [    INFO] [1/18] sub-n027/sub-n027_ses-120218a.nwb: OK
+2026-12-19 12:46:44,090 [    INFO] [2/18] sub-n026/sub-n026_ses-120218a.nwb: OK
+2026-12-19 12:46:44,181 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-19 12:46:44,388 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-19 12:46:44,858 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-19 12:46:44,948 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-19 12:46:45,005 [    INFO] [3/18] sub-n027/sub-n027_ses-120220a.nwb: OK
+2026-12-19 12:46:45,053 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-19 12:46:45,105 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-19 12:46:45,311 [    INFO] [4/18] sub-n027/sub-n027_ses-120215e.nwb: OK
+2026-12-19 12:46:45,536 [    INFO] [5/18] sub-n027/sub-n027_ses-120214a_obj-pn7w2.nwb: OK
+2026-12-19 12:46:45,660 [    INFO] [6/18] sub-n027/sub-n027_ses-120308a.nwb: OK
+2026-12-19 12:46:45,834 [    INFO] [7/18] sub-n027/sub-n027_ses-120214a.nwb: OK
+2026-12-19 12:46:45,981 [    INFO] [8/18] sub-n027/sub-n027_ses-120215a.nwb: OK
+2026-12-19 12:46:46,771 [    INFO] [9/18] sub-n027/sub-n027_ses-120222a.nwb: OK
+2026-12-19 12:46:47,061 [    INFO] [10/18] sub-n028/sub-n028_ses-120223a.nwb: OK
+2026-12-19 12:46:47,510 [    INFO] [11/18] sub-n028/sub-n028_ses-120222a.nwb: OK
+2026-12-19 12:46:47,723 [    INFO] [12/18] sub-n028/sub-n028_ses-120302a.nwb: OK
+2026-12-19 12:46:48,059 [    INFO] [13/18] sub-n040/sub-n040_ses-121110a.nwb: OK
+2026-12-19 12:46:48,211 [    INFO] [14/18] sub-n040/sub-n040_ses-121026c_obj-pvpi76.nwb: OK
+2026-12-19 12:46:48,372 [    INFO] [15/18] sub-n040/sub-n040_ses-121026c_obj-1rtjd2v.nwb: OK
+2026-12-19 12:46:48,487 [    INFO] [16/18] sub-n040/sub-n040_ses-121108a.nwb: OK
+2026-12-19 12:46:49,038 [    INFO] [17/18] sub-n040/sub-n040_ses-121024a.nwb: OK
+2026-12-19 12:46:49,193 [    INFO] [18/18] sub-n040/sub-n040_ses-121112a.nwb: OK
+2026-12-19 12:46:50,311 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 18
+By severity:
+  INFO: 18
+By validator:
+  dandi: 18
+By standard:
+  DANDI-LAYOUT: 18
+2026-12-19 12:46:50,312 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.19-12.46.29Z-4227.log
+2026-12-19 12:46:51,022 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.19-12.46.51Z-9957.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
